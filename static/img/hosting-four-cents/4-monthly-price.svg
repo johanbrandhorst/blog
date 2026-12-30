@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="404.64pt" viewBox="0 0 720 404.64" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-30T15:38:53.675074</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 404.64 
+L 720 404.64 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 309.6 368.2224 
+L 669.6 368.2224 
+L 669.6 82.8 
+L 309.6 82.8 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 309.6 368.2224 
+L 309.6 82.8 
+" clip-path="url(#p8df547a5c1)" style="fill: none; stroke: #e7e7e7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="309.6" y="380.079822" transform="rotate(-0 309.6 380.079822)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 364.145455 368.2224 
+L 364.145455 82.8 
+" clip-path="url(#p8df547a5c1)" style="fill: none; stroke: #e7e7e7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="364.145455" y="380.079822" transform="rotate(-0 364.145455 380.079822)">5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 418.690909 368.2224 
+L 418.690909 82.8 
+" clip-path="url(#p8df547a5c1)" style="fill: none; stroke: #e7e7e7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="418.690909" y="380.079822" transform="rotate(-0 418.690909 380.079822)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 473.236364 368.2224 
+L 473.236364 82.8 
+" clip-path="url(#p8df547a5c1)" style="fill: none; stroke: #e7e7e7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="473.236364" y="380.079822" transform="rotate(-0 473.236364 380.079822)">15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 527.781818 368.2224 
+L 527.781818 82.8 
+" clip-path="url(#p8df547a5c1)" style="fill: none; stroke: #e7e7e7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="527.781818" y="380.079822" transform="rotate(-0 527.781818 380.079822)">20</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 582.327273 368.2224 
+L 582.327273 82.8 
+" clip-path="url(#p8df547a5c1)" style="fill: none; stroke: #e7e7e7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="582.327273" y="380.079822" transform="rotate(-0 582.327273 380.079822)">25</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 636.872727 368.2224 
+L 636.872727 82.8 
+" clip-path="url(#p8df547a5c1)" style="fill: none; stroke: #e7e7e7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="636.872727" y="380.079822" transform="rotate(-0 636.872727 380.079822)">30</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(185.326875 108.549696)">This setup, December</text>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(202.43875 121.752704)">two apps, CA$0.04</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_16"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(139.149219 154.585567)">This setup, no free allowances</text>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(193.74875 167.788575)">two apps, estimated</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17"/>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(245.818281 200.621438)">Replit Core</text>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(86.447188 213.824446)">$20 of credits for the agent and hosting</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_18"/>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(242.427188 246.657309)">Lovable Pro</text>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(244.429531 259.860317)">100 credits</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_19"/>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(237.276094 292.69318)">Bolt.new Pro</text>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(242.624844 305.896188)">10M tokens</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_20"/>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(266.704531 338.729051)">v0 Plus</text>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(181.072969 351.932059)">$30 of credits per user</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 309.6 120.089055 
+L 310.036364 120.089055 
+L 310.036364 100.75399 
+L 309.6 100.75399 
+z
+" clip-path="url(#p8df547a5c1)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 309.6 166.124926 
+L 404.509091 166.124926 
+L 404.509091 146.789861 
+L 309.6 146.789861 
+z
+" clip-path="url(#p8df547a5c1)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 309.6 212.160797 
+L 527.781818 212.160797 
+L 527.781818 192.825732 
+L 309.6 192.825732 
+z
+" clip-path="url(#p8df547a5c1)" style="fill: #c2c2c2"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 309.6 258.196668 
+L 582.327273 258.196668 
+L 582.327273 238.861603 
+L 309.6 238.861603 
+z
+" clip-path="url(#p8df547a5c1)" style="fill: #c2c2c2"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 309.6 304.232539 
+L 582.327273 304.232539 
+L 582.327273 284.897474 
+L 309.6 284.897474 
+z
+" clip-path="url(#p8df547a5c1)" style="fill: #c2c2c2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 309.6 350.26841 
+L 636.872727 350.26841 
+L 636.872727 330.933345 
+L 309.6 330.933345 
+z
+" clip-path="url(#p8df547a5c1)" style="fill: #c2c2c2"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 309.6 368.2224 
+L 309.6 82.8 
+" clip-path="url(#p8df547a5c1)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="315.490909" y="113.279374" transform="rotate(-0 315.490909 113.279374)">under $0.04</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="409.963636" y="159.315245" transform="rotate(-0 409.963636 159.315245)">$8.70</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="533.236364" y="205.351116" transform="rotate(-0 533.236364 205.351116)">$20</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="587.781818" y="251.386987" transform="rotate(-0 587.781818 251.386987)">$25</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="587.781818" y="297.422858" transform="rotate(-0 587.781818 297.422858)">$25</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="642.327273" y="343.458729" transform="rotate(-0 642.327273 343.458729)">$30</text>
+   </g>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 14.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="14.4" y="25.180134" transform="rotate(-0 14.4 25.180134)">Hosting two apps here, against one builder subscription</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="14.4" y="50.465559" transform="rotate(-0 14.4 50.465559)">US$ a month. Not like for like: the builders' prices include AI building, the blue bars are hosting only</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8df547a5c1">
+   <rect x="309.6" y="82.8" width="360" height="285.4224"/>
+  </clipPath>
+ </defs>
+</svg>
